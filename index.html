@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12382e"><title>Wedding Invitation | Vajahath Alikhan &amp; Haj Harisha</title>
+<style>
+:root{--forest:#12382e;--forest-deep:#09251e;--forest-mid:#1e4a3c;--gold:#b58a4a;--gold-light:#e8d3a6;--ink:#27382f;--cream:#fffaf1;--paper:#fffdf8;--blush:#f4e8df;--line:#d9c49b;--shadow:0 24px 70px #17382c20}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body,button{font-family:"Times New Roman",Times,serif}
+body{background:var(--forest-deep);color:var(--ink);overflow-x:hidden}
+button{font-size:inherit}
+/* Cover and envelope */
+.cover{min-height:100svh;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 20px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#f8edd8 0%,#d8c29a 34%,#214638 78%,#09251e 100%);isolation:isolate}
+.cover:before{content:"";position:absolute;inset:18px;border:1px solid #f0dba9;outline:1px solid #e7d09a55;outline-offset:7px;pointer-events:none}
+.cover:after{content:"";position:absolute;width:min(88vw,680px);aspect-ratio:1;border:1px solid #f8e8c455;border-radius:50%;box-shadow:0 0 0 24px #f8e8c40b,0 0 0 52px #f8e8c408;z-index:-1}
+.cover-floral{position:absolute;width:min(58vw,470px);top:-20px;left:-28px;opacity:.95;pointer-events:none;animation:floatSoft 8s ease-in-out infinite}
+.cover-floral.right{left:auto;right:-28px;transform:scaleX(-1);animation-delay:-4s}
+.cover-brand{font-size:14px;letter-spacing:5px;color:#fff4d8;text-shadow:0 2px 15px #14271e;margin-bottom:32px;text-transform:uppercase}
+.envelope{width:min(340px,84vw);height:226px;position:relative;perspective:1200px;cursor:pointer;filter:drop-shadow(0 24px 28px #071b1388);transition:transform .4s}
+.envelope:active{transform:scale(.98)}
+.env-back{position:absolute;inset:0;background:linear-gradient(135deg,#fffaf0,#d7c49b);border:1px solid #f8e8c0;z-index:1}
+.env-letter{position:absolute;left:6%;top:5%;width:88%;height:88%;background:linear-gradient(145deg,#fffdf6,#f0e3c9);border:1px solid #c7a66c;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform 1.25s cubic-bezier(.2,.8,.2,1)}
+.env-letter small{font-size:12px;letter-spacing:4px;color:#806239}.env-letter strong{font-size:48px;font-weight:400;color:#98713c;margin-top:10px;letter-spacing:5px}
+.env-flap{position:absolute;top:0;left:0;width:0;height:0;border-left:170px solid transparent;border-right:170px solid transparent;border-top:132px solid #ead9b5;transform-origin:top;transition:transform .95s ease;z-index:5;filter:drop-shadow(0 2px 2px #8a7440)}
+.env-front{position:absolute;bottom:0;left:0;width:0;height:0;border-left:170px solid transparent;border-right:170px solid transparent;border-bottom:120px solid #c8b17f;z-index:4}
+.env-side{position:absolute;top:0;width:0;height:0;border-top:113px solid transparent;border-bottom:113px solid transparent;z-index:3}.env-side.left{left:0;border-left:170px solid #e5d5b1}.env-side.right{right:0;border-right:170px solid #d7c49a}
+.seal{position:absolute;z-index:7;left:50%;top:91px;transform:translateX(-50%);width:70px;height:70px;border-radius:50%;display:grid;place-items:center;color:#fff4d8;font-size:20px;letter-spacing:1px;background:radial-gradient(circle at 30% 25%,#e5cd91,#8e6937 72%);border:2px solid #f6e5b7;box-shadow:0 0 0 5px #b18d4d66,0 5px 15px #513a1d66;transition:opacity .4s}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:1}.envelope.open .env-letter{transform:translateY(-150px);z-index:7}.envelope.open .seal{opacity:0}
+.cover-hint{margin-top:38px;color:#fff2d5;font-size:13px;letter-spacing:4px;animation:pulse 2s infinite}
+/* Invitation sections */
+.invitation{display:none}.invitation.show{display:block}
+.section{position:relative;isolation:isolate;min-height:92svh;padding:110px 22px 100px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#fffefa 0%,#f9f0e3 58%,#eee0ce 100%)}
+.section:nth-child(even){background:radial-gradient(ellipse at 50% 0%,#285342 0%,#173e32 58%,#0c2b23 100%);color:var(--cream)}
+.section:before{content:"";position:absolute;inset:16px;border:1px solid #b58a4a77;outline:1px solid #b58a4a22;outline-offset:5px;pointer-events:none;z-index:-1}
+.section:after{content:"✧  ❧  ✧";position:absolute;bottom:23px;left:0;right:0;color:#b58a4a99;letter-spacing:14px;font-size:19px;pointer-events:none}
+.content{width:min(650px,100%);margin:auto;position:relative;z-index:3}
+.eyebrow{font-size:13px;letter-spacing:4px;color:#916b36;margin-bottom:20px;text-transform:uppercase}
+.section:nth-child(even) .eyebrow{color:#f0d8a6}
+.heading{font-weight:400;font-size:clamp(36px,8vw,58px);line-height:1.15;color:inherit}
+.description{font-size:20px;line-height:1.8;margin:22px auto 0;max-width:500px;color:inherit}
+.names{font-size:clamp(38px,9vw,62px);line-height:1.25;font-weight:400;color:#a77c3f;text-shadow:0 2px 0 #fff7e8}
+.section:nth-child(even) .names{color:#f0d7a4;text-shadow:0 2px 10px #071d15}
+.amp{display:block;font-size:28px;color:#c7a36a;margin:5px}
+.ornament{height:22px;width:min(260px,70%);margin:24px auto;background:linear-gradient(90deg,transparent,#bd9659,transparent);clip-path:polygon(0 48%,38% 48%,44% 0,50% 48%,56% 0,62% 48%,100% 48%,100% 54%,62% 54%,56% 100%,50% 54%,44% 100%,38% 54%,0 54%);opacity:.8}
+/* Floral corner images on every screen */
+.floral{position:absolute;z-index:1;pointer-events:none;width:min(52vw,390px);height:auto;top:-12px;left:-22px;opacity:.92;filter:drop-shadow(0 8px 12px #3a2b1a16);animation:floatSoft 8s ease-in-out infinite}
+.floral.fr{left:auto;right:-22px;transform:scaleX(-1);animation-delay:-3s}
+.floral.bl{top:auto;bottom:-38px;left:-22px;transform:scaleY(-1);opacity:.7;animation-delay:-5s}
+.floral.br{top:auto;bottom:-38px;left:auto;right:-22px;transform:scale(-1,-1);opacity:.7;animation-delay:-2s}
+/* Welcome page */
+.welcome{background:radial-gradient(ellipse at 50% 20%,#fffefa 0%,#f6eadc 62%,#e9d8c4 100%)!important;color:#29372e}
+.welcome .content{max-width:700px;padding-top:22px}
+.bismillah{font-size:29px;color:#8d6837;line-height:1.9;margin-bottom:14px}
+.welcome-title{font-size:clamp(48px,11vw,76px);font-weight:400;line-height:1.1;color:#173c30;text-shadow:0 2px 0 #fff,0 5px 18px #a9854b30}
+.couple-art{width:min(440px,90%);height:auto;display:block;margin:10px auto -4px;filter:drop-shadow(0 16px 22px #40301f2c);animation:coupleFloat 6s ease-in-out infinite}
+.welcome .description{max-width:540px;color:#35463a}
+.scroll-link{display:inline-flex;align-items:center;gap:12px;color:#173c30;text-decoration:none;font-size:13px;letter-spacing:3px;border:1px solid #b58a4a;padding:13px 23px;margin-top:22px;background:#fffaf0d9;box-shadow:0 8px 24px #7a5b3020;animation:glow 2.5s infinite}
+.scroll-link span{font-size:22px;animation:arrow 1.25s infinite}
+/* Event cards */
+.event-box{max-width:470px;margin:32px auto 0;padding:38px 25px 34px;border:1px solid #c5a36c;background:linear-gradient(145deg,#fffdf7ed,#f6ead8ed);color:#26392f;position:relative;box-shadow:inset 0 0 0 6px #c6a66a15,0 20px 55px #071e1524}
+.event-box:before,.event-box:after{content:"❧";position:absolute;color:#b58a4a;font-size:35px;top:4px}.event-box:before{left:12px}.event-box:after{right:12px;transform:scaleX(-1)}
+.event-box h3{font-size:27px;letter-spacing:6px;color:#9b713a;font-weight:400}
+.event-divider{width:70%;height:1px;background:linear-gradient(90deg,transparent,#b58a4a,transparent);margin:24px auto}
+.event-info{display:flex;gap:15px;align-items:flex-start;text-align:left;max-width:345px;margin:22px auto;font-size:19px;line-height:1.6;color:#29382f}
+.event-icon{width:28px;color:#9b713a;font-size:22px}.event-label{display:block;font-size:12px;letter-spacing:3px;color:#8c6738}.event-value{display:block;font-size:22px;color:#1e382d}
+.map-button{display:inline-block;margin-top:18px;padding:14px 26px;background:linear-gradient(135deg,#c7a36a,#8e6837);color:#fffdf5;text-decoration:none;letter-spacing:2px;font-size:13px;box-shadow:0 8px 20px #8e683733}
+.dua{font-size:clamp(24px,5vw,34px);line-height:2.1;color:#a47a40;direction:rtl;margin:28px auto}.section:nth-child(even) .dua{color:#f1d9a8}
+.translation{font-size:20px;line-height:1.9;max-width:500px;margin:auto}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:35px}
+.time-unit{min-width:78px;padding:18px 10px;border:1px solid #b58a4a;background:#ffffff1c;box-shadow:0 8px 22px #0a1d1622}
+.time-unit strong{display:block;font-size:30px;font-weight:400;color:#b58a4a}.section:nth-child(even) .time-unit strong{color:#f0d8a6}.time-unit span{font-size:12px;letter-spacing:2px;display:block;margin-top:8px}
+.final-section{background:radial-gradient(ellipse at 50% 10%,#315b48,#12382e 70%)!important;color:var(--cream)}
+.final-date{font-size:30px;color:#f0d8a6;margin:30px}.final-initials{font-size:70px;font-weight:400;color:#f0d8a6;margin:25px}.final-tagline{font-size:27px;line-height:1.6;color:#f0d8a6}
+.footer{background:#08231c;color:#f0d8a6;text-align:center;padding:28px;letter-spacing:3px;font-size:13px;position:relative;overflow:hidden}
+/* pillars, lanterns and floating petals */
+.pillar{position:absolute;z-index:2;top:12%;bottom:12%;width:24px;opacity:.62;pointer-events:none;background:linear-gradient(90deg,#876638,#f0d9a6 35%,#a77c42 68%,#6e512d);border-radius:12px;box-shadow:0 0 0 5px #c5a36a22,0 0 24px #d4b77b22}
+.pillar:before,.pillar:after{content:"";position:absolute;left:-13px;width:50px;height:15px;border-radius:50%;background:linear-gradient(90deg,#806033,#f4dfb1,#8c6837);box-shadow:0 0 0 3px #d5b77b44}
+.pillar:before{top:0}.pillar:after{bottom:0}
+.pillar.left{left:22px}.pillar.right{right:22px}
+.lantern{position:absolute;z-index:2;top:12%;width:48px;height:78px;border:2px solid #c5a36a;border-radius:14px 14px 19px 19px;background:linear-gradient(#e8d4a255,#c39a4a22);box-shadow:0 0 25px #e7c77c77,inset 0 0 18px #f8e6b277;animation:sway 4s ease-in-out infinite;pointer-events:none}
+.lantern:before{content:"";position:absolute;left:20px;top:-42px;height:42px;border-left:1px solid #c5a36a}.lantern:after{content:"✦";position:absolute;inset:0;display:grid;place-items:center;color:#ffe6a9;font-size:25px;text-shadow:0 0 15px #ffe6a9}
+.lantern.left{left:56px}.lantern.right{right:56px;animation-delay:-2s}
+.petal{position:fixed;top:-30px;z-index:8;pointer-events:none;color:#e9c6bb;text-shadow:0 2px 5px #94714c66;animation:fall linear forwards}
+/* scroll cue and music */
+.scroll-cue{position:fixed;z-index:30;bottom:18px;left:50%;transform:translateX(-50%);display:none;align-items:center;gap:10px;padding:11px 17px;border-radius:30px;border:1px solid #c6a66a;background:#12382ef2;color:#fff1d1;box-shadow:0 5px 24px #0003;font-size:12px;letter-spacing:2px;white-space:nowrap;animation:cueGlow 2s infinite}
+.scroll-cue.show{display:flex}.scroll-cue.hide{opacity:0;transition:opacity .5s;pointer-events:none}.scroll-cue .chevrons{font-size:20px;animation:arrow 1.2s infinite}
+.music-control{position:fixed;z-index:40;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;border:1px solid #e7d09a;background:linear-gradient(145deg,#d8bb7c,#8b6635);color:white;font-size:23px;box-shadow:0 0 0 5px #c7a36a33,0 8px 24px #0004;display:none;cursor:pointer}.music-control.show{display:block}
+.spark{position:fixed;z-index:50;pointer-events:none;color:#f5d98d;text-shadow:0 0 12px #f4d58c;animation:sparkle .9s ease-out forwards}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes pulse{50%{opacity:.55}}@keyframes floatSoft{50%{transform:translateY(9px)}}@keyframes coupleFloat{50%{transform:translateY(-7px)}}@keyframes glow{50%{box-shadow:0 0 28px #c6a66a66}}@keyframes arrow{50%{transform:translateY(6px)}}@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}@keyframes cueGlow{50%{box-shadow:0 5px 30px #c6a66a66}}@keyframes sparkle{to{transform:translate(var(--dx),var(--dy)) scale(.2) rotate(90deg);opacity:0}}@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(540deg);opacity:.1}}
+@media(max-width:600px){.section{padding:100px 18px 92px;min-height:90svh}.floral{width:65vw;opacity:.78}.floral.bl,.floral.br{width:55vw}.pillar{width:13px;opacity:.35}.pillar.left{left:8px}.pillar.right{right:8px}.pillar:before,.pillar:after{left:-7px;width:27px;height:10px}.lantern{width:34px;height:57px;top:10%}.lantern:before{left:14px;top:-30px;height:30px}.lantern.left{left:28px}.lantern.right{right:28px}.couple-art{width:min(390px,96%);margin-top:18px}.event-box{padding:34px 18px}.cover-floral{width:70vw}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<section class="cover" id="cover">
+<img class="cover-floral" src="floral-corner.webp" alt=""><img class="cover-floral right" src="floral-corner.webp" alt="">
+<p class="cover-brand">A celebration of love &amp; duas</p>
+<div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open wedding invitation" onclick="openEnvelope()">
+<div class="env-back"></div><div class="env-letter"><small>YOU ARE INVITED</small><strong>V &amp; H</strong></div><div class="env-side left"></div><div class="env-side right"></div><div class="env-flap"></div><div class="env-front"></div><div class="seal">V &amp; H</div>
+</div>
+<p class="cover-hint">✧ &nbsp; TAP TO OPEN &nbsp; ✧</p>
+</section>
+<main class="invitation" id="invitation">
+<section class="section welcome">
+<img class="floral" src="floral-corner.webp" alt=""><img class="floral fr" src="floral-corner.webp" alt=""><img class="floral bl" src="floral-corner.webp" alt=""><img class="floral br" src="floral-corner.webp" alt="">
+<div class="pillar left"></div><div class="pillar right"></div><div class="lantern left"></div><div class="lantern right"></div>
+<div class="content reveal"><p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><h1 class="welcome-title">Wedding Invitation</h1><div class="ornament"></div>
+<img class="couple-art" src="couple-illustration.webp" alt="Illustration of a groom in a formal suit and a bride in a modest embroidered hijab saree">
+<p class="description">With the blessings of Allah, our families warmly invite you to celebrate this joyous occasion with us.</p>
+<a class="scroll-link" href="#bride-groom">SCROLL TO EXPLORE <span>↓</span></a></div></section>
+<section class="section" id="bride-groom"><img class="floral" src="floral-corner.webp" alt=""><img class="floral fr" src="floral-corner.webp" alt=""><img class="floral bl" src="floral-corner.webp" alt=""><img class="floral br" src="floral-corner.webp" alt=""><div class="pillar left"></div><div class="pillar right"></div><div class="lantern left"></div><div class="lantern right"></div><div class="content reveal"><p class="eyebrow">THE BRIDE &amp; GROOM</p><h2 class="names">Vajahath Alikhan<span class="amp">&amp;</span>Haj Harisha</h2><div class="ornament"></div><p class="description">Two hearts, one beautiful journey.</p></div></section>
+<section class="section"><img class="floral" src="floral-corner.webp" alt=""><img class="floral fr" src="floral-corner.webp" alt=""><img class="floral bl" src="floral-corner.webp" alt=""><img class="floral br" src="floral-corner.webp" alt=""><div class="lantern left"></div><div class="lantern right"></div><div class="content reveal"><p class="eyebrow">A BEAUTIFUL DU'A</p><h2 class="heading">A Blessing for the Couple</h2><p class="dua">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p><div class="ornament"></div><p class="translation">"May Allah bless you, shower His blessings upon you, and unite both of you in goodness."</p></div></section>
+<section class="section"><img class="floral" src="floral-corner.webp" alt=""><img class="floral fr" src="floral-corner.webp" alt=""><img class="floral bl" src="floral-corner.webp" alt=""><img class="floral br" src="floral-corner.webp" alt=""><div class="pillar left"></div><div class="pillar right"></div><div class="lantern left"></div><div class="lantern right"></div><div class="content reveal"><p class="eyebrow">THE WEDDING CEREMONY</p><h2 class="heading">Nikah</h2><div class="event-box"><h3>NIKAH</h3><div class="event-divider"></div><div class="event-info"><span class="event-icon">📅</span><div><span class="event-label">DATE</span><span class="event-value">27 May 2027</span><span>Thursday</span></div></div><div class="event-info"><span class="event-icon">🕒</span><div><span class="event-label">TIME</span><span class="event-value">6:00 PM</span></div></div><div class="event-info"><span class="event-icon">📍</span><div><span class="event-label">VENUE</span><span class="event-value">Syed Sirajuddeen Dargah</span></div></div><div class="event-divider"></div><a class="map-button" href="https://maps.app.goo.gl/n6ogq5YyVsViVJbD6?g_st=ac" target="_blank" rel="noopener">VIEW LOCATION</a></div></div></section>
+<section class="section"><img class="floral" src="floral-corner.webp" alt=""><img class="floral fr" src="floral-corner.webp" alt=""><img class="floral bl" src="floral-corner.webp" alt=""><img class="floral br" src="floral-corner.webp" alt=""><div class="pillar left"></div><div class="pillar right"></div><div class="lantern left"></div><div class="lantern right"></div><div class="content reveal"><p class="eyebrow">THE CELEBRATION CONTINUES</p><h2 class="heading">Valima</h2><div class="event-box"><h3>VALIMA</h3><div class="event-divider"></div><div class="event-info"><span class="event-icon">📅</span><div><span class="event-label">DATE</span><span class="event-value">28 May 2027</span><span>Friday</span></div></div><div class="event-info"><span class="event-icon">🕒</span><div><span class="event-label">TIME</span><span class="event-value">2:00 PM</span></div></div><div class="event-divider"></div></div></div></section>
+<section class="section"><img class="floral" src="floral-corner.webp" alt=""><img class="floral fr" src="floral-corner.webp" alt=""><img class="floral bl" src="floral-corner.webp" alt=""><img class="floral br" src="floral-corner.webp" alt=""><div class="lantern left"></div><div class="lantern right"></div><div class="content reveal"><p class="eyebrow">THE COUNTDOWN BEGINS</p><h2 class="heading">Until Our Special Day</h2><p class="description">27 May 2027</p><div class="countdown"><div class="time-unit"><strong id="days">000</strong><span>DAYS</span></div><div class="time-unit"><strong id="hours">00</strong><span>HOURS</span></div><div class="time-unit"><strong id="minutes">00</strong><span>MINUTES</span></div><div class="time-unit"><strong id="seconds">00</strong><span>SECONDS</span></div></div></div></section>
+<section class="section"><img class="floral" src="floral-corner.webp" alt=""><img class="floral fr" src="floral-corner.webp" alt=""><img class="floral bl" src="floral-corner.webp" alt=""><img class="floral br" src="floral-corner.webp" alt=""><div class="pillar left"></div><div class="pillar right"></div><div class="lantern left"></div><div class="lantern right"></div><div class="content reveal"><p class="eyebrow">A SPECIAL MESSAGE</p><h2 class="heading">Thank You</h2><div class="ornament"></div><p class="description">Looking forward to celebrating our special day with you.</p><p class="description">With the blessings of Allah, our families warmly invite you to celebrate this joyous occasion with us.</p><div class="ornament"></div><h2 class="heading" style="font-style:italic">"And We Created You In Pairs"</h2><p class="description">Surah An-Naba (78:8)</p></div></section>
+<section class="section final-section"><img class="floral" src="floral-corner.webp" alt=""><img class="floral fr" src="floral-corner.webp" alt=""><img class="floral bl" src="floral-corner.webp" alt=""><img class="floral br" src="floral-corner.webp" alt=""><div class="pillar left"></div><div class="pillar right"></div><div class="lantern left"></div><div class="lantern right"></div><div class="content reveal"><p class="eyebrow">A NEW CHAPTER BEGINS</p><p class="final-date">27 May 2027</p><div class="ornament"></div><h2 class="final-initials">V ❤️ H</h2><p class="final-tagline">United by Allah's Blessings</p><div class="ornament"></div></div></section>
+</main>
+<footer class="footer">V &amp; H · WEDDING INVITATION</footer>
+<audio id="weddingMusic" preload="auto" loop><source src="Convert_noortunes.official_7798ce77018e45e183ab40316b428c0c.mp3" type="audio/mpeg"></audio>
+<button class="music-control" id="musicControl" aria-label="Play or pause music" onclick="toggleMusic()">♫</button>
+<div class="scroll-cue" id="scrollCue"><span class="chevrons">⌄</span> SCROLL TO EXPLORE <span class="chevrons">⌄</span></div>
+<script>
+const audio=document.getElementById('weddingMusic');
+function openEnvelope(){const env=document.getElementById('envelope');if(env.classList.contains('open'))return;env.classList.add('open');audio.play().then(()=>{document.getElementById('musicControl').classList.add('show');document.getElementById('musicControl').textContent='Ⅱ'}).catch(()=>document.getElementById('musicControl').classList.add('show'));setTimeout(()=>{document.getElementById('cover').style.display='none';document.getElementById('invitation').classList.add('show');window.scrollTo(0,0);startReveal();showScrollCue();startPetals()},1500)}
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnvelope()}});
+function toggleMusic(){if(audio.paused){audio.play().then(()=>document.getElementById('musicControl').textContent='Ⅱ').catch(()=>{})}else{audio.pause();document.getElementById('musicControl').textContent='♫'}}
+function startReveal(){const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el))}
+const cue=document.getElementById('scrollCue');let cueTimer;function showScrollCue(){cue.classList.add('show');cue.classList.remove('hide');clearTimeout(cueTimer);cueTimer=setTimeout(()=>cue.classList.add('hide'),8500)}window.addEventListener('scroll',()=>{if(window.scrollY>90)cue.classList.add('hide');else if(document.getElementById('invitation').classList.contains('show'))showScrollCue()},{passive:true});
+const symbols=['✦','✧','⋆','✺','❀'];let lastSpark=0;function sparkle(x,y){for(let i=0;i<7;i++){const s=document.createElement('span');s.className='spark';s.textContent=symbols[Math.floor(Math.random()*symbols.length)];s.style.left=x+'px';s.style.top=y+'px';s.style.setProperty('--dx',(Math.random()*130-65)+'px');s.style.setProperty('--dy',(Math.random()*-110-15)+'px');s.style.fontSize=(11+Math.random()*15)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),1000)}}document.addEventListener('pointerdown',e=>{const now=Date.now();if(now-lastSpark<55)return;lastSpark=now;sparkle(e.clientX,e.clientY)});
+function startPetals(){setInterval(()=>{if(!document.getElementById('invitation').classList.contains('show'))return;const p=document.createElement('span');p.className='petal';p.textContent=['✿','❀','·'][Math.floor(Math.random()*3)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*13)+'px';p.style.setProperty('--drift',(Math.random()*180-90)+'px');p.style.animationDuration=(8+Math.random()*8)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),17000)},950)}
+const weddingDate=new Date('2027-05-27T18:00:00+05:30').getTime();function updateCountdown(){const d=weddingDate-Date.now();const vals=d<=0?[0,0,0,0]:[Math.floor(d/86400000),Math.floor(d/3600000%24),Math.floor(d/60000%60),Math.floor(d/1000%60)];['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(i===0?3:2,'0'))}updateCountdown();setInterval(updateCountdown,1000);
+</script>
+</body></html>

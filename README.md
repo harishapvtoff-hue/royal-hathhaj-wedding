@@ -1,3 +1,3 @@
 Royal Hathhaj Wedding Invitation
 
-Upload index.html and the accompanying MP3 file to the GitHub repository root, then enable GitHub Pages from Settings → Pages → Deploy from a branch → main → /(root).
+Upload all files in this folder to the root of the GitHub repository. Keep the image assets and MP3 beside index.html. Enable GitHub Pages from Settings → Pages → Deploy from a branch → main → /(root).
